@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "discord": {
+      "command": "doppler",
+      "args": [
+        "run",
+        "--command",
+        "node /Users/alyshialedlie/code/ISInternal/discordmcp/build/index.js"
+      ]
+    }
+  }
+}
